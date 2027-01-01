@@ -3,7 +3,7 @@
 Free update for TEF6686 / TEF6687 radios: new firmware for the radio and an Android app for your mobile. Based on PE5PVB v3.0.0.
 
 > [!IMPORTANT]
-> This version is entirely for you to test. Install it yourself and tell me what works and what does not, in our WhatsApp group or under **Issues** on this page. You install it at your own risk.
+> This version is entirely for you to test. Install it yourself and tell me what works and what does not, on the **[feedback page](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/new)** (free GitHub login needed), so that all problems are in one place. You install it at your own risk.
 
 ## Download
 
