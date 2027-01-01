@@ -12,6 +12,7 @@ Switch your radio on and read the bottom of its screen. It tells you which file 
 | The screen shows | Your radio | Download |
 |---|---|---|
 | **Patch v102** | TEF6686 | ⬇️ **[KumarTEF-3.5.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5/KumarTEF-3.5.zip)** |
+| **Patch v102** | **Deepelec DP-666** | 🧪 **[KumarTEF-3.5-DP666.zip (72 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5-dp666/KumarTEF-3.5-DP666.zip)** (test version) |
 | **Patch v205** | TEF6687 | ⬇️ **[KumarTEF-3.4.zip (73 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.4/KumarTEF-3.4.zip)** |
 | **Patch v101** | | ❌ Do not install |
 
@@ -21,11 +22,13 @@ Only the new app, for both radios: **[KumarTEFRadio-2.0.apk (57 MB)](https://git
 
 3.5 is made for both tuners, but so far it has been tested only on a TEF6686.
 
+**Deepelec DP-666:** I do not have this radio, so its file has not run on one yet. It is the same 3.5 with all its features except the IR remote, set for the touch screen, knob and number keys of the DP-666. Please test it and [tell me](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/new) what works.
+
 Guide with pictures: [GUIDE_ENGLISH.pdf](GUIDE_ENGLISH.pdf) | All versions: [Releases](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases)
 
 ❌ **Do not install it on:**
 - radios with an **ARS display**
-- radios with a touch screen, Deepelec DP-666 and Attaky radios
+- other radios with a touch screen, and Attaky radios (the Deepelec DP-666 only with its own file)
 - radios without a normal ESP32 (4 MB)
 
 ## What is new
@@ -77,6 +80,8 @@ You need a Windows PC and a USB **data** cable.
 5. It asks "Does your radio have a BOOT-button": type **n** first and press Enter.
 6. Do not remove the cable until it says **Update completed**.
 
+**Deepelec DP-666:** step 5 is different. Switch the radio on while you hold its **BOOT** button, then press a key on the PC.
+
 | Problem | What to do |
 |---|---|
 | No COM port in the list | Use a data cable, not a charging cable. If it still does not come, install the USB driver: CP210x or CH340, whichever chip your radio has. |
@@ -93,6 +98,8 @@ Switch the radio off. Hold the key given below and switch the radio on. Release 
 | Knob turns the wrong way | **BW** |
 | Knob jumps or does not work | **Press the knob** |
 | Already installed on an ARS display | **MODE + press the knob** (not tested by me) |
+
+**Deepelec DP-666** that had my normal 3.4 or 3.5 before: choose **Main settings → Device settings → Factory reset** once.
 
 ## 2. Connect the radio to Wi-Fi
 
@@ -205,7 +212,7 @@ The FM-DX Webserver of FMDX.org runs inside your mobile. No laptop and no Raspbe
 
 ## 10. Go back to the original firmware
 
-Do not worry, you can always install again over USB. Download the official version from [PE5PVB's page](https://github.com/PE5PVB/TEF6686_ESP32/releases), install it in the same way, and choose **3 (Other models)**.
+Do not worry, you can always install again over USB. Download the official version from [PE5PVB's page](https://github.com/PE5PVB/TEF6686_ESP32/releases), install it in the same way, and choose **3 (Other models)**. On a Deepelec DP-666 choose **1 (Deepelec DP-666)**.
 
 ## For a PC or another web server
 
@@ -221,6 +228,7 @@ Do not worry, you can always install again over USB. Download the official versi
 - Not tested with 3.5: the keys, the IR remote and Bluetooth.
 - App 2.0: with the same radio from a PC. Please tell me how it works on your mobile.
 - Firmware 3.4, app 1.8 and the web server: with a TEF6687.
+- Deepelec DP-666: not tested on a real radio yet. The IR remote cannot work there, because the number keys use its pin.
 
 ## Thanks and licence
 
@@ -229,6 +237,6 @@ Do not worry, you can always install again over USB. Download the official versi
 - DRM decoder: Dream (GPL v2), Fraunhofer FDK AAC, FFTW, Speex.
 - Station list: FMDX.org / FMLIST. Towns: GeoNames (CC BY 4.0). Font: Montserrat (OFL).
 
-All licences are in LICENSES.txt inside the zip. For programmers: the source with all changes is in KumarTEF-3.5-source.zip and KumarTEF-3.4-source.zip on the [release pages](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases).
+All licences are in LICENSES.txt inside the zip. For programmers: the source with all changes is in KumarTEF-3.5-source.zip, KumarTEF-3.5-DP666-source.zip and KumarTEF-3.4-source.zip on the [release pages](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases).
 
 This software is free and comes without any warranty.
