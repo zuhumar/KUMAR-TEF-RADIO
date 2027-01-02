@@ -11,18 +11,16 @@ Switch your radio on and read the bottom of its screen. It tells you which file 
 
 | The screen shows | Your radio | Download |
 |---|---|---|
-| **Patch v102** | TEF6686 | ⬇️ **[KumarTEF-3.5.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5/KumarTEF-3.5.zip)** |
-| **Patch v102** | **Deepelec DP-666** | 🧪 **[KumarTEF-3.5-DP666.zip (72 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5-dp666/KumarTEF-3.5-DP666.zip)** (test version) |
-| **Patch v205** | TEF6687 | ⬇️ **[KumarTEF-3.4.zip (73 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.4/KumarTEF-3.4.zip)** |
+| **Patch v102** | TEF6686 | ⬇️ **[KumarTEF-3.7.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7.zip)** |
+| **Patch v205** | TEF6687 | ⬇️ **[KumarTEF-3.7.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7.zip)** |
+| **Patch v102** | **Deepelec DP-666** | 🧪 **[KumarTEF-3.7-DP666.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7-DP666.zip)** (test version) |
 | **Patch v101** | | ❌ Do not install |
 
 Each zip has everything: radio firmware, Windows installer, Android app and the guide.
 
-Only the new app, for both radios: **[KumarTEFRadio-2.0.apk (57 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5/KumarTEFRadio-2.0.apk)**
+Only the new app, for all these radios: **[KumarTEFRadio-2.6.apk (57 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEFRadio-2.6.apk)**
 
-3.5 is made for both tuners, but so far it has been tested only on a TEF6686.
-
-**Deepelec DP-666:** I do not have this radio, so its file has not run on one yet. It is the same 3.5 with all its features except the IR remote, set for the touch screen, knob and number keys of the DP-666. Please test it and [tell me](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/new) what works.
+**Deepelec DP-666:** I do not have this radio. [A user has tested 3.5 on a real DP-666](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/4): screen, touch, Wi-Fi, app, FM stereo and RDS work. 3.7 has the same settings for it, but it has not run on a DP-666 yet. Please test it and [tell me](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/new) what works.
 
 Guide with pictures: [GUIDE_ENGLISH.pdf](GUIDE_ENGLISH.pdf) | All versions: [Releases](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases)
 
@@ -33,17 +31,27 @@ Guide with pictures: [GUIDE_ENGLISH.pdf](GUIDE_ENGLISH.pdf) | All versions: [Rel
 
 ## What is new
 
-**Firmware 3.5 (TEF6686)**
-- FM over Wi-Fi: the buzz is gone
-- DRM: the radio lost 3 to 7 % of the signal on the way to the mobile. Now nothing is lost in a good Wi-Fi
-- CW, RTTY and PSK: the sound over Wi-Fi was missing. Now it comes
-- The radio sends its live spectrum of 40 kHz to the app
-- Live spectrum: strong DRM signals were shown too small. This is corrected
+**Firmware 3.7**
+- FM on the mobile: the full stereo, as the station sends it. Until now the radio made the stereo of weak stations narrower (needs app 2.3 or newer)
+- MW, SW and LW on the mobile: the bandwidth stays as you set it. Until now it fell to 4 kHz while the mobile listened
+- TEF6686: the sound of MW, SW, LW, SSB and CW on the mobile is clean now. Until now a part of it arrived damaged, most of all on SW and LW
+- TEF6687: everything of 3.5 now works on this radio too
+- De-emphasis 0 / 50 / 75 can be changed from the app
 
-**App 2.0**
-- Live spectrum and waterfall on MW, SW, LW and DRM (needs firmware 3.5)
-- DRM is now a key beside LW on the Remote page
+**App 2.6**
+- DRM: the sound of xHE-AAC stations (for example 711 kHz) no longer stops for a moment again and again. That was a fault in the decoder
+- DRM: new key **Record signal** below the programmes. It records one minute and opens the send dialog, so you can send me a signal that does not sound right. In the file are the signal, the model of the mobile, the versions and the tuner chip, not your place
+- FM: less hiss where a station plays, and the stereo stays. Between the stations FM hisses as on the radio itself
+- Two new keys under **Listen on this phone**: De-emphasis 0 / 50 / 75, and Noise reduction on / off
+- Short gaps in the Wi-Fi (up to 0.3 seconds) are bridged
+- **Settings**, **About**, **Licences**: the licences of everything in the app. The AAC decoder is a program of its own now, separate from the DRM decoder, and the source of the app itself is in the source zip
+
+**Already since 3.5 and app 2.0**
+- Live spectrum and waterfall of 40 kHz in the app on MW, SW, LW and DRM
+- DRM is a key beside LW on the Remote page
 - Type a frequency and tap OK. The arrows go from channel to channel
+- CW, RTTY and PSK: the sound comes over Wi-Fi
+- TEF6686: no buzz in FM over Wi-Fi, and no loss of the DRM signal on the way to the mobile in a good Wi-Fi
 
 **Already since 3.4**
 - Remote control from your mobile
@@ -71,7 +79,7 @@ Guide with pictures: [GUIDE_ENGLISH.pdf](GUIDE_ENGLISH.pdf) | All versions: [Rel
 You need a Windows PC and a USB **data** cable.
 
 > [!WARNING]
-> The settings and saved channels of the radio will be erased. Write them down first. Only if the radio has 3.4 already, they stay.
+> The settings and saved channels of the radio will be erased. Write them down first. Only if the radio has 3.4 or 3.5 already, they stay.
 
 1. Download the zip for your radio on the PC ([see above](#download)). Right-click it and choose **Extract All**. Do not start anything from inside the zip.
 2. Connect the radio to the PC with the USB cable and switch the radio on.
@@ -99,7 +107,7 @@ Switch the radio off. Hold the key given below and switch the radio on. Release 
 | Knob jumps or does not work | **Press the knob** |
 | Already installed on an ARS display | **MODE + press the knob** (not tested by me) |
 
-**Deepelec DP-666** that had my normal 3.4 or 3.5 before: choose **Main settings → Device settings → Factory reset** once.
+**Deepelec DP-666** that had my normal 3.4, 3.5 or 3.7 before: choose **Main settings → Device settings → Factory reset** once.
 
 ## 2. Connect the radio to Wi-Fi
 
@@ -114,7 +122,7 @@ The Wi-Fi must be **2.4 GHz**; the radio cannot see 5 GHz. It remembers up to 4 
 
 Needs Android 8 or newer.
 
-1. Open this page on your mobile and download [KumarTEFRadio-2.0.apk](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.5/KumarTEFRadio-2.0.apk). It is also inside KumarTEF-3.5.zip.
+1. Open this page on your mobile and download [KumarTEFRadio-2.6.apk](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEFRadio-2.6.apk). It is also inside the zip of your radio.
 2. Tap the APK and install it, also over an older version of the app. If the mobile asks, allow "unknown sources".
 3. Keep the mobile and the radio on the same Wi-Fi.
 4. Open the app. It finds the radio by itself, and the light at the top turns green.
@@ -128,6 +136,8 @@ If it does not find the radio: open **Settings**, type the address of the radio 
 On the **Remote** page, tap **Listen on this phone**. The sound comes over Wi-Fi and continues when the screen is off.
 
 - FM is in stereo when the radio is set to Stereo.
+- **De-emphasis** (FM): 50 for India and Europe, 75 for America, 0 for none. The sound of the radio itself changes too.
+- **Noise reduction** (FM) takes away the hiss of weak stations on the mobile. Switch it off to hear the sound just as the radio sends it.
 - MUTE on the radio silences only the radio, not the mobile.
 - Type a frequency (100.1 or 720) and tap **OK**. The arrows go to the next channel: FM 100 kHz, MW and LW 9 kHz, SW 5 kHz.
 - Only one mobile or PC can listen directly at a time. For more people, use the web server.
@@ -141,6 +151,7 @@ On the **Remote** page, tap **Listen on this phone**. The sound comes over Wi-Fi
 3. Choose where you want the sound: on the mobile, on the radio, or both.
 4. The sound starts when the SNR is above 11 dB. A long wire antenna outside helps the most.
 5. **Stop DRM** puts the radio back to where it was.
+6. The sound is not right although the SNR is good? Tap **Record signal** below the programmes. It records one minute and opens the send dialog. Save the file and add it to a [message to me](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/new).
 
 DRM needs Wi-Fi; the USB cable is not enough. On old 32-bit mobiles DRM is not tested yet.
 
@@ -155,7 +166,7 @@ On MW, SW, LW and DRM the **Remote** page shows the signals 20 kHz to both sides
 - Only a flat line at the bottom: no signal there.
 - The arrows in the corner make the picture as large as the screen.
 
-It needs firmware 3.5 and Wi-Fi. It does not come on FM, nor while you listen to MW or SW on the mobile: the radio can send only one of them.
+It needs firmware 3.5 or newer, and Wi-Fi. It does not come on FM, nor while you listen to MW or SW on the mobile: the radio can send only one of them.
 
 ## 7. Web server in your own Wi-Fi
 
@@ -206,8 +217,9 @@ The FM-DX Webserver of FMDX.org runs inside your mobile. No laptop and no Raspbe
 | "Another phone or computer listens to this radio now" | Stop that one, or use the web server. |
 | Sound comes with gaps | Keep the radio nearer to the router. |
 | The radio itself is silent, and Seek does not stop | The squelch is too high. Turn its knob down, or on the radio: **Main settings → Use squelch → Off**. |
-| "The picture of 40 kHz needs the software 3.5 in the radio" | Install 3.5 (TEF6686). With a TEF6687 the picture does not come yet. |
+| "The picture of 40 kHz needs the software 3.5 in the radio" | Install 3.7 in the radio (part 1). |
 | FM is not in stereo | Tap Mono / Stereo on the Remote page. The signal must be strong enough. |
+| FM on the mobile sounds too dull or too sharp | Choose another De-emphasis on the Remote page. India and Europe have 50. |
 | "the XDR key is wrong" on the Web page | Type the XDRGTK password of your radio. It is `password` until you change it. |
 
 ## 10. Go back to the original firmware
@@ -222,21 +234,21 @@ Do not worry, you can always install again over USB. Download the official versi
 
 ## What is tested
 
-- Firmware 3.5: one evening on one TEF6686 radio. Sound over Wi-Fi and USB, live spectrum, tuning, search and the connection for web servers.
-- DRM with 3.5: BBC World Service on 17575 kHz was received and decoded.
+- Firmware 3.7: on one TEF6686 and one TEF6687 radio. Sound over Wi-Fi on FM, MW, SW, LW, SSB, CW and NFM, the live spectrum, and the way of the DRM signal to the app.
+- DRM: BBC World Service on 17575 kHz was received and decoded with 3.5. The DRM part is the same in 3.7.
 - The spectrum of strong DRM signals is checked only by calculation: there is no such strong signal at my place. Please tell me how it looks near a DRM transmitter.
-- Not tested with 3.5: the keys, the IR remote and Bluetooth.
-- App 2.0: with the same radio from a PC. Please tell me how it works on your mobile.
-- Firmware 3.4, app 1.8 and the web server: with a TEF6687.
-- Deepelec DP-666: not tested on a real radio yet. The IR remote cannot work there, because the number keys use its pin.
+- App 2.6: the FM sound was checked on a PC with both radios. The DRM decoder gives exactly the same sound as before the AAC decoder became a program of its own: checked with real recordings of 711 and 783 kHz on a PC and on an ARM computer. Not tested yet: a real mobile, and the 18 kHz wide signal of 711 kHz with three programmes. Please tell me how it works on your mobile.
+- Not tested with 3.7: the keys, the IR remote and Bluetooth.
+- Deepelec DP-666: [3.5 was tested by a user](https://github.com/zuhumar/KUMAR-TEF-RADIO/issues/4), 3.7 not yet. The IR remote cannot work there, because the number keys use its pin.
 
 ## Thanks and licence
 
 - Firmware: Sjef Verhoeven (PE5PVB) and team. Sound over Wi-Fi: superbar13 (SuperOmega). GPL v3, see [LICENSE](LICENSE).
-- Web page: FM-DX Webserver by NoobishSVK and contributors (GPL v3), Node.js, frp, LAME.
-- DRM decoder: Dream (GPL v2), Fraunhofer FDK AAC, FFTW, Speex.
-- Station list: FMDX.org / FMLIST. Towns: GeoNames (CC BY 4.0). Font: Montserrat (OFL).
+- App: Kumar TEF Radio, GPL v3. USB cable: usb-serial-for-android by mik3y (MIT).
+- DRM decoder: Dream (GPL v2), FFTW, Speex. AAC decoder, a program of its own: Fraunhofer FDK AAC, under its own licence.
+- Web page: FM-DX Webserver by NoobishSVK and contributors (GPL v3), Node.js, frp (Apache 2.0), LAME (LGPL).
+- Station lists: FMDX.org / FMLIST, VU2JOS, EiBi. Towns: GeoNames (CC BY 4.0). Font: Montserrat (OFL).
 
-All licences are in LICENSES.txt inside the zip. For programmers: the source with all changes is in KumarTEF-3.5-source.zip, KumarTEF-3.5-DP666-source.zip and KumarTEF-3.4-source.zip on the [release pages](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases).
+All licences are in the app (**Settings**, **About**, **Licences**) and in LICENSES.txt inside the zip. For programmers: the source of everything, with all changes and with the app itself, is in KumarTEF-3.7-source.zip. The older versions have source zips of their own, still without the app. All are on the [release pages](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases).
 
 This software is free and comes without any warranty.
