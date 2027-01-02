@@ -7,12 +7,11 @@ Free update for TEF6686 / TEF6687 radios: new firmware for the radio and an Andr
 
 ## Download
 
-Switch your radio on and read the bottom of its screen. It tells you which file you need:
+Switch your radio on and read the bottom of its screen first:
 
 | The screen shows | Your radio | Download |
 |---|---|---|
-| **Patch v102** | TEF6686 | ⬇️ **[KumarTEF-3.7.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7.zip)** |
-| **Patch v205** | TEF6687 | ⬇️ **[KumarTEF-3.7.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7.zip)** |
+| **Patch v102** or **Patch v205** | TEF6686 or TEF6687 (the same file for both) | ⬇️ **[KumarTEF-3.7.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7.zip)** |
 | **Patch v102** | **Deepelec DP-666** | 🧪 **[KumarTEF-3.7-DP666.zip (74 MB)](https://github.com/zuhumar/KUMAR-TEF-RADIO/releases/download/v3.7/KumarTEF-3.7-DP666.zip)** (test version) |
 | **Patch v101** | | ❌ Do not install |
 
